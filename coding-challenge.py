@@ -17,3 +17,18 @@ def if_same_ints(num, num_to_check):
     return True
 
 # tested and it works!
+
+def permuted_multiples(num):
+    mult_2 = num * 2
+    mult_3 = num * 3
+    mult_4 = num * 4
+    mult_5 = num * 5
+    mult_6 = num * 6
+    if if_same_ints(mult_2, mult_3) == True and if_same_ints(mult_2, mult_4) == True and if_same_ints(mult_2, mult_5) == True and if_same_ints(mult_2,mult_6) == True:
+        return True
+
+for i in range(1,1000000):
+    if permuted_multiples(i) != True:
+        continue
+    else:
+        print(i)
